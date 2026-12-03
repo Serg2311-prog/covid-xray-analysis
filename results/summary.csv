@@ -1,0 +1,8 @@
+metric,value
+source_rows,950
+clean_rows,950
+unique_patients,472
+diagnosis_categories,13
+covid_records,584
+age_missing_before,237
+date_missing_before,289

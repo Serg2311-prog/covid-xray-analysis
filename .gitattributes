@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
+*.csv -text
+*.pdf binary
+*.png binary
+*.parquet binary
+*.pptx binary

@@ -1,0 +1,14 @@
+diagnosis,records,share_pct,unique_patients,avg_age_known
+COVID-19,584,61.47,321,56.3
+Unknown,84,8.84,27,
+Pneumonia,81,8.53,42,51.2
+Bacterial Pneumonia,73,7.68,29,49.95
+Pneumocystis,30,3.16,17,37.84
+No Finding,22,2.32,19,52.3
+Tuberculosis,18,1.89,11,42.41
+Other Viral Pneumonia,16,1.68,7,45.75
+SARS,16,1.68,8,50.06
+Lipoid Pneumonia,13,1.37,6,55.62
+MERS,10,1.05,4,
+Aspergillosis,2,0.21,2,24.0
+Aspiration Pneumonia,1,0.11,1,74.0
